@@ -41,8 +41,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body class="bg-light">
 
 <div class="container mt-5">
-
-<div class="card p-4 shadow">
+    <div class="card p-4 shadow">
+    <div class="logo">👤</div>
 
 <h2 class="text-center mb-4">User Registration</h2>
 

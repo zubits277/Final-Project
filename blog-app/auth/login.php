@@ -46,7 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <div class="container mt-5">
 
 <div class="card shadow p-4">
-
+<div class="logo">🔐</div>
 <h2 class="text-center mb-4">User Login</h2>
 
 <form method="POST">
