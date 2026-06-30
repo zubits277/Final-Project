@@ -11,10 +11,9 @@ if (!isset($_SESSION["username"])) {
 <html>
 <head>
     <title>Dashboard</title>
-    <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
 </head>
-
 <body class="bg-light">
 
 <nav class="navbar navbar-dark bg-dark">
